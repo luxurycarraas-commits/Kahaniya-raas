@@ -3,7 +3,7 @@ import requests
 import edge_tts
 
 GEMINI_KEY = os.environ["GEMINI_API_KEY"]
-GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.8-flash")
 TOPIC = os.environ.get("TOPIC", "").strip()
 VOICE = os.environ.get("VOICE", "hi-IN-MadhurNeural")
 PRIVACY = os.environ.get("PRIVACY", "private")  # private / unlisted / public
